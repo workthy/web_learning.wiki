@@ -31,5 +31,17 @@ Grunt:自动化的项目构建工具，对重复执行的任务像压缩，合�
 
 * mysql
 
+# 参考资料
 
+## 参考书籍
+* 《Node与Express开发》
+* 《javascript面向编程对象指南》
+
+## 参考项目
+* [《Node与Express开发》书籍对应的项目](https://github.com/EthanRBrown/web-development-with-node-and-express)
+* [基于NodeJs+MongoDB搭建的云瓣影音网站&微信端](https://github.com/MuYunyun/yunban)
+
+
+## 参考视频
+*  [mooc视频： Node+mongodb建站攻略](http://www.imooc.com/learn/75)
 
