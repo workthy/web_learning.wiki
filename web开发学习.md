@@ -49,6 +49,8 @@ JADE & Handlebars 比较
 * sublime 
 视频： [前端开发工具技巧介绍—Sublime篇](http://www.imooc.com/learn/40)
 
+常用插件有： ConvertToUTF8 用于识别gbk编码的文件
+
 * vim
 
 ## Nodejs
