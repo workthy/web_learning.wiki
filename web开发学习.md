@@ -68,6 +68,10 @@ JADE & Handlebars 比较
 
 ### mysql
 
+ubuntu 14下的安装方法是
+`sudo apt-get install python-mysqldb`
+`sudo apt-get install mysql-workbench`
+
 ## 版本控制
 
 * Git
