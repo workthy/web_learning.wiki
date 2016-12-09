@@ -80,6 +80,10 @@ ubuntu 14下的安装方法是
 中文简介： [Git和Github简单教程](http://www.cnblogs.com/schaepher/p/5561193.html)
 英文： [Github Help](https://help.github.com/)
 
+## 其他
+* ubuntu 14挂载windows的ntfs分区失败的问题，可以这样解决
+`sudo blkid` + `sudo ntfsfix /dev/sdb2` 具体的盘符在点击Computer左栏的device下双击看挂载时的报错能看到
+
 # 参考资料
 
 ## 参考书籍
