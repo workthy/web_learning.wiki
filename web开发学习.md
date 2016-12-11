@@ -65,8 +65,11 @@ JADE & Handlebars 比较
 
 ### mongodb
 * [官方安装及各编程语言文档](https://docs.mongodb.com/master/#getting-started)
+  可视化编辑和查询工具可用compass。
 
 ### mysql
+
+如果需要界面进行编辑，推荐和workbench一起使用。
 
 ubuntu 14下的安装方法是
 `sudo apt-get install python-mysqldb`
