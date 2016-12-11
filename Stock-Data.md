@@ -1,5 +1,15 @@
 # 股票数据来源
 
+## 财经网站
+
+* 新浪：数据比较全面。“财务分析”菜单中只有主要财务指标，“财务数据”菜单基本没什么用，“财务报表”栏是具体三大报表的数据。不提供数据下载功能。eg,[中国建筑](http://money.finance.sina.com.cn/corp/go.php/vFD_FinancialGuideLine/stockid/601668/displaytype/4.phtml)
+
+* 网易：数据或有缺失，界面非常清爽，提供数据下载功能。可以从财务分析菜单中获得主要财务指标/财务报表数据等。[格力](http://quotes.money.163.com/1000651.html#9b01)
+[提供股票对比功能](http://quotes.money.163.com/tools/stockcomp/index.html)
+
+* 雪球选股：支持选股功能，提供的指标还额外包括了雪球关注数、评论数等。
+
+## 开源数据
 [量化投资者是如何获取实时行情数据的呢？](https://www.zhihu.com/question/27980657/answer/121985948)
 
 对于其中的github项目，据调查是有三个最活跃的项目分别是zipline/tushare（基本面和宏观数据等）/vnpy（量化交易平台）,我审查过的项目包括：
